@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Directory — NoVA Resource Hub</title>
+    <meta
+      name="description"
+      content="Search and filter approved community resources across Northern Virginia."
+    />
+
+    <script src="../js/functionality/theme-init.js"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=DM+Sans:wght@400;500&family=Noto+Sans+JP:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <div class="page-wave-bg" aria-hidden="true"></div>
+
+    <div class="page">
+      <div id="nav-container"></div>
+
+      <main class="page-body">
+        <div class="section-container">
+          <h1 class="dir-title page-title scroll-reveal">Directory</h1>
+
+          <div class="search-wrap">
+            <input
+              id="directory-search"
+              class="search-underline"
+              type="text"
+              placeholder="Search resources..."
+              aria-label="Search resources"
+            />
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Category filters">
+            <button class="tab-btn is-active" data-category="All" type="button">All</button>
+            <button class="tab-btn" data-category="Health" type="button">Health</button>
+            <button class="tab-btn" data-category="Housing" type="button">Housing</button>
+            <button class="tab-btn" data-category="Food" type="button">Food</button>
+            <button class="tab-btn" data-category="Education" type="button">Education</button>
+            <button class="tab-btn" data-category="Legal" type="button">Legal</button>
+            <button class="tab-btn" data-category="Crisis" type="button">Crisis</button>
+            <button class="tab-btn" data-category="Senior Services" type="button">Senior Services</button>
+          </div>
+
+          <div id="directory-list" aria-live="polite"></div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <div>
+            <h3>NoVA Resource Hub</h3>
+            <p>A public gateway to community services across Northern Virginia.</p>
+          </div>
+          <div>
+            <h4>Directory</h4>
+            <div class="footer-links">
+              <a href="directory.html">Browse All</a>
+              <a href="directory.html">Health</a>
+              <a href="directory.html">Housing</a>
+              <a href="directory.html">Food</a>
+            </div>
+          </div>
+          <div>
+            <h4>Resources</h4>
+            <div class="footer-links">
+              <a href="submit.html">Submit a Resource</a>
+              <a href="map.html">Resource Map</a>
+              <a href="references.html">References</a>
+            </div>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <p>
+              Northern Virginia Region<br />
+              info@novaresourcehub.org
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">© 2026 NoVA Resource Hub. All rights reserved.</div>
+      </footer>
+    </div>
+
+    <!-- GSAP Core + Plugins (Local) -->
+    <script src="../gsap/gsap.min.js"></script>
+    <script src="../gsap/ScrollTrigger.min.js"></script>
+    <script src="../gsap/SplitText.min.js"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../js/animations/smooth-scroll.js"></script>
+    <script src="../js/functionality/resources.js"></script>
+    <script src="../js/functionality/nav.js"></script>
+    <script src="../js/animations/directory-gsap.js"></script>
+    <script src="../js/functionality/directory.js"></script>
+  </body>
+</html>

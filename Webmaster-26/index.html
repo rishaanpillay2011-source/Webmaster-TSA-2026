@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NoVA Resource Hub — Northern Virginia Community Resources</title>
+    <meta
+      name="description"
+      content="A public gateway to community services, nonprofits, and civic programs across Northern Virginia."
+    />
+    <meta name="author" content="NoVA Resource Hub" />
+
+    <script src="./js/functionality/theme-init.js"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=DM+Sans:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Syne:wght@400;700;800&family=Playwrite+IE:wght@100;200;300;400&display=swap"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/fold-effect.css" />
+  </head>
+
+  <body>
+    <div class="page">
+      <div id="nav-container"></div>
+
+      <header class="hero">
+        <div class="section-container hero-inner">
+          <h1 class="hero-title">Resources for<br />Northern Virginia</h1>
+          <p class="hero-subtitle">
+            A public gateway to community services, nonprofits, and civic programs across the NoVA corridor.
+          </p>
+          <div class="hero-ctas">
+            <a class="cta-link" href="html/directory.html">Explore Directory →</a>
+            <a class="cta-link" href="html/submit.html">Submit a Resource →</a>
+          </div>
+        </div>
+      </header>
+
+      <section class="alerts-section">
+        <div class="section-container">
+          <h3 class="alerts-label gsap-split-label" id="alerts-label">COMMUNITY NOTICES</h3>
+          <div class="alerts-list" id="alerts-list">
+            <div class="alert-item gsap-alert-item">
+              <span class="alert-tag">TRANSIT</span>
+              <p>Metro Silver Line supports access to services from Reston to Arlington.</p>
+            </div>
+            <div class="alert-item gsap-alert-item">
+              <span class="alert-tag">HOUSING</span>
+              <p>Loudoun and Prince William counties have expanded rental assistance eligibility through June 2026.</p>
+            </div>
+            <div class="alert-item gsap-alert-item">
+              <span class="alert-tag">FOOD</span>
+              <p>Summer meal programs for children under 18 begin June 2 across Fairfax County public school sites.</p>
+            </div>
+            <div class="alert-item gsap-alert-item">
+              <span class="alert-tag">HEALTH</span>
+              <p>Fairfax County mobile health clinics operating Saturdays through August at community centers.</p>
+            </div>
+            <div class="alert-item gsap-alert-item">
+              <span class="alert-tag">LEGAL</span>
+              <p>LSNV is offering free immigration consultations every Thursday in Falls Church through July.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-section">
+        <div class="section-container">
+          <h2 class="section-title gsap-split-title" id="featured-title">Featured Resources</h2>
+
+          <div
+            class="featured-grid"
+            id="featured-grid"
+            aria-live="polite"
+          ></div>
+        </div>
+      </section>
+
+      <section class="mission-strip mission bg-primary">
+        <div class="section-container">
+          <p class="mission-quote gsap-split-quote" id="mission-quote">"Bridging the gap between data and citizenry."</p>
+          <div class="mission-grid">
+            <p class="mission-text gsap-split-mission">
+              Aggregating services from across Fairfax, Arlington, Loudoun, and Prince William counties into one searchable hub.
+            </p>
+            <p class="mission-text gsap-split-mission">
+              Empowering residents with direct access to nonprofits, civic programs, and crisis resources without barriers.
+            </p>
+            <p class="mission-text gsap-split-mission">
+              Community-submitted and vetted — ensuring the directory stays current, relevant, and inclusive.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fold Effect Section -->
+      <div class="screen" id="fold-effect">
+        <div class="wrapper-3d">
+          <div class="fold fold-top">
+            <div class="fold-align">
+              <div class="fold-content">
+                <div class="marquee">
+                  <div class="track">
+                    Collaborators.Collaborators.<span class="-focus">Collaborators.</span>Collaborators.Collaborators.Collaborators.Collaborators.Collaborators.
+                  </div>
+                </div>
+
+                <div class="marquee">
+                  <div class="track">
+                    Neighbors.Neighbors.<span class="-focus">Neighbors.</span>Neighbors.Neighbors.Neighbors.Neighbors.Neighbors.
+                  </div>
+                </div>
+
+                <div class="marquee">
+                  <div class="track">
+                    Contributors.Contributors.<span class="-focus">Contributors.</span>Contributors.Contributors.Contributors.Contributors.Contributors.
+                  </div>
+                </div>
+
+                <div class="marquee">
+                  <div class="track">
+                    Believers.<span class="-focus">Believers.</span>Believers.Believers.Believers.Believers.Believers.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="fold fold-center" id="center-fold">
+            <div class="fold-align">
+              <div class="fold-content" id="center-content">
+                <div class="marquee">
+                  <div class="track">
+                    Collaborators.Collaborators.<span class="-focus">Collaborators.</span>Collaborators.Collaborators.Collaborators.Collaborators.Collaborators.
+                  </div>
+                </div>
+
+                <div class="marquee">
+                  <div class="track">
+                    Neighbors.Neighbors.<span class="-focus">Neighbors.</span>Neighbors.Neighbors.Neighbors.Neighbors.Neighbors.
+                  </div>
+                </div>
+
+                <div class="marquee">
+                  <div class="track">
+                    Contributors.Contributors.<span class="-focus">Contributors.</span>Contributors.Contributors.Contributors.Contributors.Contributors.
+                  </div>
+                </div>
+
+                <div class="marquee">
+                  <div class="track">
+                    Believers.<span class="-focus">Believers.</span>Believers.Believers.Believers.Believers.Believers.Believers.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="fold fold-bottom">
+            <div class="fold-align">
+              <div class="fold-content">
+                <div class="marquee">
+                  <div class="track">
+                    Collaborators.Collaborators.<span class="-focus">Collaborators.</span>Collaborators.Collaborators.Collaborators.Collaborators.Collaborators.
+                  </div>
+                </div>
+
+                <div class="marquee">
+                  <div class="track">
+                    Neighbors.Neighbors.<span class="-focus">Neighbors.</span>Neighbors.Neighbors.Neighbors.Neighbors.Neighbors.
+                  </div>
+                </div>
+
+                <div class="marquee">
+                  <div class="track">
+                    Contributors.Contributors.<span class="-focus">Contributors.</span>Contributors.Contributors.Contributors.Contributors.Contributors.
+                  </div>
+                </div>
+
+                <div class="marquee">
+                  <div class="track">
+                    Believers.<span class="-focus">Believers.</span>Believers.Believers.Believers.Believers.Believers.Believers.Believers.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="allinone-section">
+        <div class="section-container">
+          <h2 class="allinone-text text">All In One Place</h2>
+        </div>
+      </section>
+
+      <section class="parallax-section" id="parallax-section">
+        <div class="parallax-frame">
+          <div class="parallax-layer parallax-terrain"></div>
+          <div class="parallax-layer parallax-peffect"></div>
+
+          <svg class="parallax-water" viewBox="0 0 1400 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="waterGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#2b6daa" stop-opacity="1" />
+                <stop offset="40%" stop-color="#164b7d" stop-opacity="1" />
+                <stop offset="70%" stop-color="#0f3059" stop-opacity="1" />
+                <stop offset="100%" stop-color="#041327" stop-opacity="1" />
+              </linearGradient>
+              <filter id="bubbleGlow"><feGaussianBlur in="SourceGraphic" stdDeviation="2" /></filter>
+              <filter id="bubbleGlowSoft"><feGaussianBlur in="SourceGraphic" stdDeviation="1.2" /></filter>
+            </defs>
+            <rect width="1400" height="900" fill="url(#waterGradient)"/>
+            <!-- Sandy seafloor, no corals -->
+            <path class="seafloor" d="M0,800 C150,760 300,800 450,775 C600,750 760,800 900,775 C1040,750 1180,800 1400,768 L1400,900 L0,900 Z" />
+            <path class="sand" d="M0,800 C200,768 350,800 520,782 C700,762 860,800 1040,778 C1220,756 1400,800 1400,850 L0,850 Z" opacity="0.5" />
+            <!-- Bubbles — more spread, varied sizes -->
+            <circle class="bubble bubble-1"  cx="80"  cy="850" r="8"  fill="rgba(255,255,255,0.18)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-2"  cx="180" cy="790" r="6"  fill="rgba(255,255,255,0.14)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-3"  cx="260" cy="840" r="10" fill="rgba(255,255,255,0.20)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-4"  cx="340" cy="760" r="5"  fill="rgba(255,255,255,0.12)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-5"  cx="430" cy="820" r="13" fill="rgba(255,255,255,0.22)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-6"  cx="510" cy="770" r="7"  fill="rgba(255,255,255,0.16)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-7"  cx="600" cy="850" r="9"  fill="rgba(255,255,255,0.18)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-8"  cx="680" cy="790" r="14" fill="rgba(255,255,255,0.24)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-9"  cx="760" cy="840" r="6"  fill="rgba(255,255,255,0.14)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-10" cx="840" cy="770" r="11" fill="rgba(255,255,255,0.20)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-11" cx="920" cy="830" r="8"  fill="rgba(255,255,255,0.16)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-12" cx="1010" cy="780" r="16" fill="rgba(255,255,255,0.22)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-13" cx="1090" cy="850" r="7"  fill="rgba(255,255,255,0.15)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-14" cx="1180" cy="800" r="10" fill="rgba(255,255,255,0.18)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-15" cx="1270" cy="840" r="12" fill="rgba(255,255,255,0.20)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-16" cx="1340" cy="770" r="6"  fill="rgba(255,255,255,0.13)" filter="url(#bubbleGlowSoft)"/>
+            <!-- Mid-water bubbles rising -->
+            <circle class="bubble bubble-17" cx="130" cy="700" r="7"  fill="rgba(255,255,255,0.13)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-18" cx="290" cy="640" r="5"  fill="rgba(255,255,255,0.11)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-19" cx="460" cy="680" r="9"  fill="rgba(255,255,255,0.15)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-20" cx="570" cy="600" r="6"  fill="rgba(255,255,255,0.12)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-21" cx="700" cy="650" r="11" fill="rgba(255,255,255,0.17)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-22" cx="830" cy="600" r="4"  fill="rgba(255,255,255,0.10)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-23" cx="950" cy="670" r="8"  fill="rgba(255,255,255,0.14)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-24" cx="1080" cy="620" r="6"  fill="rgba(255,255,255,0.12)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-25" cx="1220" cy="660" r="10" fill="rgba(255,255,255,0.16)" filter="url(#bubbleGlow)"/>
+            <!-- Deep-water bubbles -->
+            <circle class="bubble bubble-26" cx="200" cy="500" r="6"  fill="rgba(255,255,255,0.10)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-27" cx="400" cy="460" r="8"  fill="rgba(255,255,255,0.12)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-28" cx="620" cy="500" r="5"  fill="rgba(255,255,255,0.10)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-29" cx="780" cy="440" r="9"  fill="rgba(255,255,255,0.13)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-30" cx="1000" cy="480" r="7"  fill="rgba(255,255,255,0.11)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-31" cx="1150" cy="440" r="10" fill="rgba(255,255,255,0.14)" filter="url(#bubbleGlow)"/>
+            <circle class="bubble bubble-32" cx="1320" cy="500" r="5"  fill="rgba(255,255,255,0.10)" filter="url(#bubbleGlowSoft)"/>
+            <!-- High-water small bubbles -->
+            <circle class="bubble bubble-33" cx="320"  cy="360" r="4"  fill="rgba(255,255,255,0.09)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-34" cx="540"  cy="320" r="6"  fill="rgba(255,255,255,0.10)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-35" cx="860"  cy="350" r="5"  fill="rgba(255,255,255,0.09)" filter="url(#bubbleGlowSoft)"/>
+            <circle class="bubble bubble-36" cx="1100" cy="310" r="7"  fill="rgba(255,255,255,0.11)" filter="url(#bubbleGlow)"/>
+          </svg>
+
+          <div class="parallax-copy">
+            <span class="parallax-copy-label parallax-label">EXPLORE</span>
+            <span class="parallax-copy-label parallax-label parallax-label--further">FURTHER</span>
+            <div class="parallax-arrow-wrapper">
+              <div class="parallax-arrow"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <div>
+            <h3>NoVA Resource Hub</h3>
+            <p>A public gateway to community services across Northern Virginia.</p>
+          </div>
+          <div>
+            <h4>Directory</h4>
+            <div class="footer-links">
+              <a href="html/directory.html">Browse All</a>
+              <a href="html/directory.html">Health</a>
+              <a href="html/directory.html">Housing</a>
+              <a href="html/directory.html">Food</a>
+            </div>
+          </div>
+          <div>
+            <h4>Resources</h4>
+            <div class="footer-links">
+              <a href="html/submit.html">Submit a Resource</a>
+              <a href="html/map.html">Resource Map</a>
+              <a href="html/references.html">References</a>
+            </div>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <p>
+              Northern Virginia Region<br />
+              info@novaresourcehub.org
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">© 2026 NoVA Resource Hub. All rights reserved.</div>
+      </footer>
+    </div>
+
+    <!-- GSAP Core + Plugins (Local) -->
+    <script src="./gsap/gsap.min.js"></script>
+    <script src="./gsap/ScrollTrigger.min.js"></script>
+    <script src="./gsap/ScrollToPlugin.min.js"></script>
+    <script src="./gsap/SplitText.min.js"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="./js/animations/smooth-scroll.js"></script>
+    <script src="./js/animations/fold-effect.js"></script>
+    <script src="./js/functionality/resources.js"></script>
+    <script src="./js/functionality/nav.js"></script>
+    <script src="./js/functionality/index.js"></script>
+    <script src="./js/animations/home-gsap.js"></script>
+  </body>
+</html>

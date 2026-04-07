@@ -1,0 +1,696 @@
+/* ============================================================
+   marketplace.css — styles for marketplace.html & login.html
+   Matches the NoVA Resource Hub white/soft-blue ink-wash aesthetic
+   ============================================================ */
+
+/* ── Marketplace shell ────────────────────────────────────── */
+.mkt-shell {
+  padding-top: calc(var(--nav-height) + 2rem);
+  padding-bottom: 5rem;
+  min-height: calc(100vh - var(--nav-height));
+}
+
+.mkt-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.mkt-subtitle {
+  font-family: var(--font-body);
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 0.35rem 0 0;
+}
+
+/* ── Toolbar (filters + search) ──────────────────────────── */
+.mkt-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem 2rem;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+.mkt-search-wrap {
+  flex: 1 1 200px;
+  max-width: 320px;
+}
+
+/* ── Grid ─────────────────────────────────────────────────── */
+.mkt-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+  text-align: left;
+}
+
+/* ── Listing card ─────────────────────────────────────────── */
+.mkt-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 200ms ease, transform 200ms ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.mkt-card:hover {
+  box-shadow: 0 4px 24px rgba(30, 77, 140, 0.10);
+  transform: translateY(-2px);
+}
+
+/* ── Card image ───────────────────────────────────────────── */
+.mkt-card-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  background: var(--bg-alt);
+}
+
+.mkt-card-img-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: var(--bg-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+}
+
+/* ── Card body ────────────────────────────────────────────── */
+.mkt-card-body {
+  padding: 0.9rem 1rem 1.1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.mkt-card-category {
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--accent);
+}
+
+.mkt-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.25;
+  margin: 0;
+}
+
+.mkt-card-price {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--primary);
+  margin-top: 0.1rem;
+}
+
+html.dark .mkt-card-price {
+  color: var(--accent);
+}
+
+.mkt-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: auto;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.mkt-seller-name {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+/* ── Star rating ──────────────────────────────────────────── */
+.star-rating {
+  display: inline-flex;
+  gap: 1px;
+  align-items: center;
+}
+
+.star {
+  font-size: 0.7rem;
+  color: var(--border);
+  line-height: 1;
+}
+
+.star.filled {
+  color: #e8a820;
+}
+
+.star.half {
+  position: relative;
+  color: var(--border);
+}
+
+.star.half::before {
+  content: '★';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 50%;
+  overflow: hidden;
+  color: #e8a820;
+}
+
+.mkt-rating-count {
+  font-size: 0.7rem;
+  color: var(--muted);
+  font-family: var(--font-body);
+}
+
+/* ── Condition / type badge ──────────────────────────────── */
+.mkt-badge {
+  font-family: var(--font-label);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.mkt-badge--free {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.mkt-badge--trade {
+  background: color-mix(in srgb, #7c5cbf 12%, transparent);
+  border-color: #7c5cbf;
+  color: #7c5cbf;
+}
+
+html.dark .mkt-badge--trade {
+  color: #b69ee0;
+  border-color: #b69ee0;
+  background: color-mix(in srgb, #b69ee0 10%, transparent);
+}
+
+/* ── Floating action button ───────────────────────────────── */
+.mkt-fab {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 40;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 18px rgba(30, 77, 140, 0.3);
+  transition: transform 200ms ease, box-shadow 200ms ease, background 200ms ease;
+}
+
+.mkt-fab:hover {
+  transform: scale(1.08) rotate(90deg);
+  box-shadow: 0 6px 24px rgba(30, 77, 140, 0.4);
+}
+
+html.dark .mkt-fab {
+  background: var(--accent);
+  box-shadow: 0 4px 18px rgba(91, 163, 217, 0.3);
+}
+
+/* ── Login banner ─────────────────────────────────────────── */
+.mkt-login-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
+  padding: 0.75rem 1.5rem;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+}
+
+.mkt-login-banner p {
+  margin: 0;
+}
+
+.mkt-login-link {
+  color: #fff;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ── Modal ────────────────────────────────────────────────── */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 31, 61, 0.45);
+  z-index: 70;
+  backdrop-filter: blur(3px);
+  animation: fade-in 160ms ease;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 80;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  width: min(92vw, 560px);
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: modal-up 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal--detail {
+  width: min(92vw, 640px);
+}
+
+@keyframes modal-up {
+  from { opacity: 0; transform: translate(-50%, -46%); }
+  to   { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+.modal-inner {
+  padding: 2rem 2rem 2.25rem;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--muted);
+  padding: 0.25rem;
+  transition: color 160ms ease;
+  display: flex;
+  align-items: center;
+}
+.modal-close:hover { color: var(--ink); }
+
+.modal-title {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 300;
+  margin: 0 0 0.2rem;
+}
+
+.modal-subtitle {
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  margin: 0 0 1.5rem;
+}
+
+/* ── Modal two-col row ───────────────────────────────────── */
+.modal-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 1.5rem;
+}
+
+/* ── Image upload area ───────────────────────────────────── */
+.img-upload-area {
+  border: 1px dashed var(--border);
+  padding: 0;
+  cursor: pointer;
+  transition: border-color 160ms ease, background 160ms ease;
+  margin-bottom: 0.5rem;
+  position: relative;
+  aspect-ratio: 16 / 7;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.img-upload-area:hover,
+.img-upload-area:focus {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 5%, transparent);
+  outline: none;
+}
+
+.img-upload-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  pointer-events: none;
+  color: var(--muted);
+  text-align: center;
+  padding: 1rem;
+}
+
+.img-upload-label {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.img-upload-hint {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--muted);
+  opacity: 0.7;
+}
+
+.img-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+}
+
+/* ── Submit button full-width variant ───────────────────── */
+.mkt-submit-btn {
+  width: 100%;
+  margin-top: 1.75rem;
+  text-align: center;
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+}
+
+/* ── Detail modal content ────────────────────────────────── */
+.detail-img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 1.25rem;
+  background: var(--bg-alt);
+}
+
+.detail-img-placeholder {
+  width: 100%;
+  height: 200px;
+  background: var(--bg-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+
+.detail-category {
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--accent);
+  margin-bottom: 0.3rem;
+}
+
+.detail-title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 300;
+  margin: 0 0 0.5rem;
+}
+
+.detail-price {
+  font-family: var(--font-body);
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+html.dark .detail-price {
+  color: var(--accent);
+}
+
+.detail-badges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.detail-desc {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  color: var(--ink);
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+
+.detail-seller {
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.detail-seller-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.detail-seller-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.detail-seller-name {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.detail-contact-btn {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: 0.7rem 1.75rem;
+  background: var(--primary);
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+  transition: opacity 160ms ease;
+}
+.detail-contact-btn:hover { opacity: 0.88; }
+
+/* ── Login page ───────────────────────────────────────────── */
+.login-shell {
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem 5rem;
+}
+
+.login-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 2.5rem 2.5rem 2.75rem;
+  width: min(92vw, 420px);
+}
+
+.login-tabs {
+  display: flex;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.75rem;
+}
+
+.login-tab {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 0 0 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--muted);
+  cursor: pointer;
+  margin-bottom: -1px;
+  transition: color 160ms ease, border-color 160ms ease;
+}
+
+.login-tab.is-active {
+  color: var(--ink);
+  border-bottom-color: var(--accent);
+}
+
+.login-title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 300;
+  margin: 0 0 0.25rem;
+}
+
+.login-sub {
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  margin: 0 0 1.5rem;
+}
+
+.login-switch {
+  margin-top: 1.25rem;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.link-btn {
+  background: transparent;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ── Logged-in user chip (nav area) ──────────────────────── */
+.mkt-user-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: var(--muted);
+  padding: 0.3rem 0;
+}
+
+.mkt-logout-btn {
+  background: transparent;
+  border: none;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--accent);
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ── Empty state inside mkt-grid ─────────────────────────── */
+.mkt-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.mkt-empty h2 {
+  font-size: 1.75rem;
+  font-style: italic;
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+}
+
+.mkt-empty p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ── Skeleton cards ───────────────────────────────────────── */
+.mkt-card-skeleton {
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.sk-mkt-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+.sk-mkt-cat {
+  height: 10px;
+  width: 60px;
+  margin: 0.9rem 1rem 0.4rem;
+}
+
+.sk-mkt-title {
+  height: 18px;
+  width: 70%;
+  margin: 0 1rem 0.35rem;
+}
+
+.sk-mkt-price {
+  height: 14px;
+  width: 40%;
+  margin: 0 1rem 0.9rem;
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 767px) {
+  .login-card {
+    padding: 2rem 1.5rem 2.25rem;
+  }
+
+  .modal-inner {
+    padding: 1.5rem 1.25rem 1.75rem;
+  }
+
+  .modal-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .mkt-fab {
+    bottom: 4.5rem;
+    right: 1.25rem;
+  }
+
+  .mkt-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 1rem;
+  }
+}
